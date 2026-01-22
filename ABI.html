@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOTE APP</title>
+    <style>
+        body{
+            background-color: rgb(203, 199, 199);
+        }
+        h1{
+            color:darkslategrey;
+            font-weight: bold;
+            text-align: center;
+            font-size:52px;
+            padding-top:30px;
+            margin: 10px;
+        }
+        p{
+            color:gray;
+            font-size:32px;
+        }
+        .main{
+            background-color:white;
+            padding: 30px;
+            margin:40px auto;
+            height:300px;
+            width:900px;
+            border-radius:50px;
+
+        }
+        input{
+            display:block;
+            width:90%;
+            height:55px;
+            margin:10px auto;
+            border-radius: 10px;  
+            font-size:20px
+        }
+        textarea{
+            display:block;
+            width:90%;
+            height:150px;
+            margin:20px auto;
+            border-radius: 10px;  
+            font-size: 20px;
+        }
+        button{
+            background-color:blue;
+            color:white;
+            font-size: 20px;
+            width:100px;
+            height:50px;
+            border-radius: 10px;
+            cursor:pointer;
+        }
+        button:hover{
+            position:relative;
+            background-color:gray;
+            transform: all 1s ease-in-out;
+            color:gainsboro;
+
+        }
+        .date-section{
+             margin:30px auto;
+             width:900px;
+        }
+
+        .note{
+            background:#f2f2f2;
+            padding:15px;
+            margin:10px;
+            border-radius:10px;
+            border-left:10px solid blue;
+        }
+
+    </style>
+</head>
+<body>
+      <h1>My Notes App</h1>
+     <center> <p>Save your thoughts easily</p></center>
+    
+        <div class="main">
+            <input type="text" id="title" placeholder="Note Title">
+            <textarea id="content" placeholder="Write your notes...."></textarea>
+            <center><button onclick="addNote()">Add Note</button></center>
+        </div>
+        <div id="notes-container"></div>
+        <script>
+         function addNote(){
+           const title = document.getElementById("title").value;
+           const content = document.getElementById("content").value;
+
+           if(title === "" || content === ""){
+               alert("Please fill all fields");
+                    return;
+            }
+
+             const today = new Date().toDateString();
+             const container = document.getElementById("notes-container");
+
+             let dateSection = document.querySelector(`[data-date="${today}"]`);
+
+            if(!dateSection){
+               dateSection = document.createElement("div");
+               dateSection.className = "date-section";
+               dateSection.setAttribute("data-date", today);
+               dateSection.innerHTML = `<h3>${today}</h3>`;
+                container.appendChild(dateSection);
+            }
+
+               const note = document.createElement("div");
+               note.className = "note";
+               note.innerHTML = `<h4>${title}</h4><p>${content}</p>`;
+
+               dateSection.appendChild(note);
+
+               document.getElementById("title").value = "";
+               document.getElementById("content").value = "";
+            }
+        </script>
+
+
+</body>
+</html>

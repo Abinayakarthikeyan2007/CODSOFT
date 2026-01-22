@@ -1,0 +1,232 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background: linear-gradient(to right,rgb(240, 229, 151),rgb(245, 163, 177));
+    font-family: "Titillium Web", sans-serif; 
+    font-weight: 700; 
+    font-style: normal;
+}
+header { 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+    padding: 20px 40px;
+    background-color: #ff4d4d; 
+    height:40px; 
+}
+header h1 { 
+    color: white;
+}
+nav{ 
+    display:flex; 
+    padding-left:60%;
+}
+nav a { 
+    color: white;
+     margin-left: 20px;
+      text-decoration: none; 
+      font-weight: bold; 
+}
+.home { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 40px 80px;
+    min-height: calc(100vh - 80px);
+    min-height: 100vh; 
+}
+.home-me {
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.home-me h1{ 
+    font-size: 50px; 
+} 
+.home-me h3{ 
+    font-size:18px;
+     line-height:1.6; 
+} 
+.home-me button{
+    height: 45px;
+    width: 140px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    align-self: center;
+}
+.home-me button:hover{
+    background-color: #e63511;
+    color: rgb(23, 22, 22);
+}
+.home-img{ 
+    width:440px; 
+    height:440px; 
+    border-radius:70%; 
+    overflow:hidden; 
+} 
+.home-img img{ 
+    object-fit:cover;
+    width:100%; 
+    height:100%;
+    animation: rotateCircle 20s linear infinite; 
+}
+@keyframes rotateCircle {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.home-img img:hover {
+    animation-play-state: paused;
+}
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    min-height: calc(100vh - 80px);
+}
+.about-box {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: rgb(240, 241, 177);
+    padding: 40px;
+    border-radius: 25px;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    border: 5px solid #ff4d4d;
+    box-shadow: 0 0 10px rgba(255,77,77,0.5);
+}
+.about-me{
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+.about-me h1{
+    font-size: 50px; 
+}
+.about-me h3{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.about-img{ 
+    width:440px; 
+    height:440px; 
+    border-radius:70%; 
+    overflow:hidden; 
+} 
+.about-img img{ 
+    object-fit:cover;
+    width:100%; 
+    height:100%;
+    animation: rotates 20s linear infinite; 
+}
+@keyframes rotates {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.home-img img:hover {
+    animation-play-state: paused;
+}
+#menu {
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.menu-title {
+    font-size: 45px;
+    margin-bottom: 40px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+}
+
+.menu-card {
+    border: 2px solid #ff4d4d;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.7);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    margin: 15px 0 5px;
+    font-size: 22px;
+}
+
+.menu-card p {
+    font-size: 18px;
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+.menu-card button {
+    margin-top: 10px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff4d4d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.menu-card button:hover{
+     background-color: #f99a9a;
+     color: rgb(23, 22, 22);
+}
+.contact {
+    margin: 80px auto 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-line {
+    border: 2px solid #ff4d4d;
+    border-radius: 40px;
+    padding: 18px 40px;
+    background-color: #fff3f3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    font-weight: bold;
+    font-size: 16px;
+    color: #ff4d4d;
+}
+
